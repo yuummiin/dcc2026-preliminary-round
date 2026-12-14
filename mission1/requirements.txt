@@ -1,0 +1,13 @@
+# Mission 1 추론·학습 환경 (Google Colab, NVIDIA A100-SXM4-40GB에서 검증, pandas·scikit-learn은 학습 노트북용)
+# torch, torchaudio는 CUDA 빌드에 맞춰 설치 (예: --index-url https://download.pytorch.org/whl/cu130)
+numpy==2.1.3
+scipy==1.16.3
+torch==2.11.0
+torchaudio==2.11.0
+librosa==0.11.0
+soundfile==0.14.0
+threadpoolctl==3.7.0
+speechbrain==1.1.1
+transformers==5.18.0
+pandas==2.2.3
+scikit-learn==1.6.1
